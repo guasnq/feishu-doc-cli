@@ -1,0 +1,5 @@
+app_id: cli_xxxxxxxxxxxxxxxx
+app_secret: your_app_secret
+domain: https://open.feishu.cn
+record_writes: true
+runs_dir: ~/.feishu-doc-cli/runs
